@@ -11,6 +11,6 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "wrangler": "4.163.0"
+    "wrangler": "4.170.0"
   }
 }
