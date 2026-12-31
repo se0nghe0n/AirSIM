@@ -1377,7 +1377,7 @@
         DABC00000000000000000001 /* swift-composable-architecture */ = {
             isa = XCRemoteSwiftPackageReference;
             repositoryURL = "https://github.com/pointfreeco/swift-composable-architecture";
-            requirement = {kind = exactVersion; version = 1.26.2; };
+            requirement = {kind = exactVersion; version = 1.27.1; };
         };
 /* End XCRemoteSwiftPackageReference section */
 /* Begin XCSwiftPackageProductDependency section */

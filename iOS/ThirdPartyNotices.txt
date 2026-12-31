@@ -310,7 +310,7 @@ LICENSE.txt
 
 
 ========================================================================
-swift-composable-architecture 1.26.2
+swift-composable-architecture 1.27.1
 https://github.com/pointfreeco/swift-composable-architecture
 
 
