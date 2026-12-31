@@ -33,7 +33,7 @@ SOFTWARE.
 
 
 ========================================================================
-swift-case-paths 1.10.0
+swift-case-paths 1.11.1
 https://github.com/pointfreeco/swift-case-paths
 
 
@@ -62,7 +62,7 @@ SOFTWARE.
 
 
 ========================================================================
-swift-clocks 1.1.1
+swift-clocks 1.1.2
 https://github.com/pointfreeco/swift-clocks
 
 
@@ -91,7 +91,7 @@ SOFTWARE.
 
 
 ========================================================================
-swift-collections 1.7.7
+swift-collections 1.7.8
 https://github.com/apple/swift-collections
 
 
@@ -310,7 +310,7 @@ LICENSE.txt
 
 
 ========================================================================
-swift-composable-architecture 1.26.2
+swift-composable-architecture 1.27.1
 https://github.com/pointfreeco/swift-composable-architecture
 
 
